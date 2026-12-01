@@ -3,6 +3,11 @@ const nextConfig = {
   // Strict mode for better React error detection in development
   reactStrictMode: true,
 
+  // Global 404 page support for multiple root layouts ((site) and (solar))
+  experimental: {
+    globalNotFound: true,
+  },
+
   // Compress output for better performance
   compress: true,
 
