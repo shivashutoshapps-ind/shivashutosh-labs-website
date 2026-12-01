@@ -166,11 +166,11 @@ export default function SolarCoverage() {
               <span aria-hidden="true">→</span>
             </button>
             <a
-              href="tel:7906904706"
+              href="tel:+919719543259"
               onClick={handlePhoneCta}
               className={styles.bannerPhoneBtn}
             >
-              📞 <strong>7906904706</strong>
+              📞 <strong>9719543259</strong>
             </a>
           </div>
         </div>

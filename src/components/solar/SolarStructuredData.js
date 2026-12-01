@@ -10,7 +10,7 @@ export default function SolarStructuredData() {
     description:
       'अपने घर पर Solar लगवाएं – प्रभावी लागत ₹0! ZERO DOWN PAYMENT विकल्प, ₹1,08,000 तक सरकारी सब्सिडी (केंद्र ₹78,000 + यूपी ₹30,000) तथा TATA, Adani, UTL ब्रांड्स के साथ हर महीने बिजली बिल में भारी बचत।',
     url: 'https://shivashutoshlabs.com/solarsystem',
-    telephone: '+917906904706',
+    telephone: '+919719543259',
     image: 'https://shivashutoshlabs.com/solar/rooftop-installation.jpg',
     priceRange: '₹₹',
     address: {
